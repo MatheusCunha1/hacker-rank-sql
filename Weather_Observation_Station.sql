@@ -48,5 +48,22 @@ SELECT
 FROM POINT 
 ;
 
+--19
+SELECT 
+    MIN(LAT_N) A, 
+    MAX(LAT_N) B,     
+    MIN(LONG_W) C,
+    MAX(LONG_W) D
+FROM STATION)
+SELECT 
+    ROUND(
+        SQRT(
+            POWER((B - A),2) 
+                + 
+            POWER((D - C),2)
+        )
+    ,4) 
+FROM POINT 
+;
 
 
